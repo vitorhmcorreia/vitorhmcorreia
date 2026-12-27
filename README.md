@@ -44,7 +44,7 @@ I've spent 25+ years on the operations side of IT, as a sysadmin, support engine
 | [go-sendemail](https://github.com/vitorhmcorreia/go-sendemail) | Scripts and cron jobs need to e-mail a report or an alert, attachments included, without installing a mail client or building MIME by hand. One static binary that hands a standards-compliant message to the local mail relay |
 | [am-i-safe](https://github.com/vitorhmcorreia/am-i-safe) | A link can look like Amazon and lead somewhere else. This reads the address and points out what is odd, like a borrowed name or a letter from another alphabet, then hands the link to VirusTotal and other scanners, and you decide. [Website](https://vitorhmcorreia.github.io/am-i-safe/), browser extension and Android app |
 | [gridrise](https://github.com/vitorhmcorreia/gridrise) | No serious problem, just fun: JezzBall (1992) as a 3D synthwave arcade game, with a soundtrack made entirely in code. [Play it in the browser](https://vitorhmcorreia.github.io/gridrise/), on desktop or phone |
-| [RustWTM, Linux port](https://github.com/vitorhmcorreia/RustWTM/tree/linux-port) | [RustWTM](https://github.com/RustWTM/RustWTM), an open-source task manager written in Rust, is made for Windows. I'm porting it to Linux in my fork, starting with the command line (work in progress) |
+| [RustWTM, Linux port](https://github.com/vitorhmcorreia/RustWTM/tree/linux-port) | [RustWTM](https://github.com/RustWTM/RustWTM), an open-source task manager written in Rust, is made for Windows. I'm porting it to Linux in my fork, starting with the command line and the background service (work in progress) |
 
 <p align="center">
   <picture>
