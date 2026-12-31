@@ -47,11 +47,7 @@ I've spent 25+ years on the operations side of IT, as a sysadmin, support engine
 | [RustWTM, Linux port](https://github.com/vitorhmcorreia/RustWTM/tree/linux-port) | [RustWTM](https://github.com/RustWTM/RustWTM), an open-source task manager written in Rust, is made for Windows. I'm porting it to Linux in my fork, starting with the command line and the background service (work in progress) |
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vitorhmcorreia/vitorhmcorreia/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vitorhmcorreia/vitorhmcorreia/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/vitorhmcorreia/vitorhmcorreia/output/github-contribution-grid-snake.svg" alt="Contribution graph animation" />
-  </picture>
+[![My withball](https://with.ballwictb.dev/api/card/vitorhmcorreia.svg)](https://with.ballwictb.dev/)
 </p>
 
 <sub>Off the clock: composing and producing music 🎹</sub>
