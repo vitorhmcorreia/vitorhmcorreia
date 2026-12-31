@@ -46,8 +46,6 @@ I've spent 25+ years on the operations side of IT, as a sysadmin, support engine
 | [gridrise](https://github.com/vitorhmcorreia/gridrise) | No serious problem, just fun: JezzBall (1992) as a 3D synthwave arcade game, with a soundtrack made entirely in code. [Play it in the browser](https://vitorhmcorreia.github.io/gridrise/), on desktop or phone |
 | [RustWTM, Linux port](https://github.com/vitorhmcorreia/RustWTM/tree/linux-port) | [RustWTM](https://github.com/RustWTM/RustWTM), an open-source task manager written in Rust, is made for Windows. I'm porting it to Linux in my fork, starting with the command line and the background service (work in progress) |
 
-<p align="center">
-[![My withball](https://with.ballwictb.dev/api/card/vitorhmcorreia.svg)](https://with.ballwictb.dev/)
-</p>
+[![My withball](https://with.ballwictb.dev/api/card/vitorhmcorreia.svg?style=transparent)](https://with.ballwictb.dev/)
 
 <sub>Off the clock: composing and producing music 🎹</sub>
